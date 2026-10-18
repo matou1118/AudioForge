@@ -1,6 +1,6 @@
 # AudioForge
 
-> 官网 / Official site: https://ttread.cn
+> 官网 / Official site: https://www.ttread.cn/
 
 **本地音频转码。源文件永不改动，输出到单独目录。**
 
