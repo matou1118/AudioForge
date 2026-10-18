@@ -1,5 +1,7 @@
 # AudioForge
 
+> 官网 / Official site: https://ttread.cn
+
 **本地音频转码。源文件永不改动，输出到单独目录。**
 
 [![CI](https://github.com/matou1118/AudioForge/actions/workflows/ci.yml/badge.svg)](https://github.com/matou1118/AudioForge/actions/workflows/ci.yml)
